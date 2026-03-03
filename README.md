@@ -1,0 +1,1 @@
+# coin8-ex-mining
